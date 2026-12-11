@@ -54,6 +54,24 @@ export const educationData = [
         period: 'Aug 2019 – Jun 2023',
         university: 'CGPA 7.5 / 10',
         desc: 'Computer Science and Engineering, with a foundation in algorithms, data structures and software engineering.'
+    },
+    {
+        id: 2,
+        degree: 'Plus Two (Higher Secondary)',
+        institution: 'Markaz HSS',
+        board: 'Kerala State Syllabus',
+        location: 'Calicut',
+        period: 'Completed',
+        desc: 'Focused on Computer Science and Mathematics, developing early programming skills and analytical thinking.'
+    },
+    {
+        id: 3,
+        degree: 'Secondary Schooling (10th)',
+        institution: 'Sri Sri Ravishankar Vidhya Mandhir (SSRVM)',
+        board: 'CBSE Syllabus',
+        location: 'Kovoor, Calicut',
+        period: 'Completed',
+        desc: 'Completed early education with a focus on holistic development and academic excellence.'
     }
 ];
 

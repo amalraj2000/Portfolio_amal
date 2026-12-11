@@ -10,7 +10,7 @@ export default function Journey() {
         })),
         ...educationData.map(e => ({
             kind: 'Education', title: e.degree, org: e.institution, meta: [e.location, e.period].filter(Boolean).join(' · '),
-            text: e.desc, tags: [e.university].filter(Boolean),
+            text: e.desc, tags: [e.university || e.board].filter(Boolean),
         })),
     ];
 
