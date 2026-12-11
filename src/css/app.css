@@ -176,8 +176,9 @@ h1,h2,h3{font-family:var(--display);font-weight:800;line-height:.92;letter-spaci
 .form input:focus,.form textarea:focus{outline:none;border-color:var(--lime);background:#2b142680}
 .form .btn{align-self:flex-start}
 .footer{background:var(--plum);color:var(--on1);margin:12px;border-radius:16px;overflow:hidden;padding:48px 0 24px}
-.footer__links{display:flex;gap:24px;flex-wrap:wrap;font-weight:600;color:var(--on2)}
-.footer__links a:hover{color:var(--lime)}
+.footer__links{display:flex;gap:8px;flex-wrap:wrap;font-weight:600;color:var(--on2)}
+.footer__links a{position:relative;display:inline-flex;align-items:center;gap:6px;padding:12px 16px;border:1px solid var(--hair-d);border-radius:8px;transition:color .2s,background-color .2s,border-color .2s,transform .2s var(--ease-ui)}
+.footer__links a:hover{color:var(--plum);background:var(--lime);border-color:var(--lime);transform:translateY(-2px)}
 .footer__word{font:900 clamp(6rem,24vw,22rem)/.8 var(--display);letter-spacing:-.04em;color:var(--raised);white-space:nowrap;margin:56px 0 24px;text-align:center}
 .footer .mono{text-align:center}
 
