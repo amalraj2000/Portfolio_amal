@@ -208,20 +208,6 @@ export default function App() {
                 gsap.utils.toArray('.step').forEach(s => gsap.from(s, { y: 40, autoAlpha: 0, duration: 1, ease: EASE, scrollTrigger: { trigger: s, start: 'top 88%' } }));
             });
 
-            // ---- projects: pinned horizontal track (desktop) ----
-            mm.add('(min-width: 901px)', () => {
-                const track = document.querySelector('.drafts__track');
-                const dist = () => Math.max(0, track.scrollWidth - window.innerWidth);
-                gsap.fromTo(track, { x: 0 }, {
-                    x: () => -dist(), ease: 'none', immediateRender: true,
-                    scrollTrigger: { trigger: '.drafts', start: 'top top', end: () => '+=' + dist(), pin: true, anticipatePin: 1, scrub: 0.5, invalidateOnRefresh: true },
-                });
-                gsap.utils.toArray('.shot').forEach((s, i) => {
-                    gsap.fromTo(s, { y: i % 2 ? 40 : 0 }, { y: i % 2 ? -10 : 0, ease: 'none', scrollTrigger: { trigger: '.drafts', start: 'top bottom', end: 'bottom top', scrub: true } });
-                    gsap.fromTo(s.querySelector('.shot__art span'), { scale: 1.4 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: s, start: 'top bottom', end: 'center center', scrub: true } });
-                });
-            });
-
             // ---- contact + footer ----
             gsap.from('.cta__title .line > span', { yPercent: 110, duration: 1.2, stagger: 0.1, ease: EASE, scrollTrigger: { trigger: '.cta', start: 'top 70%' } });
             gsap.from('.cta__grid', { y: 30, autoAlpha: 0, duration: 0.9, delay: 0.3, ease: EASE, scrollTrigger: { trigger: '.cta', start: 'top 60%' } });

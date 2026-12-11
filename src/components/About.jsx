@@ -3,9 +3,9 @@ import { Scrub, Reveal } from './ui';
 import { stats, skills } from '../data';
 
 const counts = [
-    { n: 2, suffix: '+', label: 'Years of experience' },
-    { n: 10, suffix: '+', label: 'Live projects' },
-    { n: 12, suffix: '', label: 'Products shipped' },
+    { n: 3, suffix: '+', label: 'Years of experience' },
+    { n: 20, suffix: '+', label: 'Production apps' },
+    { n: 3, suffix: '', label: 'Flagship projects' },
 ];
 
 export default function About() {
@@ -16,9 +16,9 @@ export default function About() {
                     <span className="eyebrow eyebrow--dark"><i /> About</span>
                     <Scrub parts={[
                         'I turn messy requirements into ', { em: 'clean, scalable' },
-                        ' systems. Laravel on the backend, AWS underneath, and a habit of migrating legacy code to something you can actually maintain.',
+                        ' full-stack systems. Laravel and Next.js on top, PostgreSQL and AWS underneath, and a habit of modernising legacy code into something you can maintain.',
                     ]} />
-                    <span className="pop" data-pop>Laravel 12<br />migrations ✓</span>
+                    <span className="pop" data-pop>Laravel →<br />Next.js ✓</span>
                 </div>
             </section>
 
@@ -31,7 +31,7 @@ export default function About() {
                                 <div className="stat__l">{c.label}</div>
                             </div>
                         ))}
-                        {stats.filter(s => ['Framework', 'Cloud'].includes(s.label)).map(s => (
+                        {stats.filter(s => ['Primary stack', 'Cloud'].includes(s.label)).map(s => (
                             <div className="stat stat--txt" key={s.label} data-card>
                                 <div className="stat__n">{s.value}</div>
                                 <div className="stat__l">{s.label}</div>

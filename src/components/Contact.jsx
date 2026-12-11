@@ -20,7 +20,7 @@ export default function Contact() {
                         <div className="cta__info">
                             <a className="cta__link" href="mailto:amalrajvelliyenchery1@gmail.com">amalrajvelliyenchery1@gmail.com</a>
                             <a className="cta__link" href="tel:+919544437950">+91 95444 37950</a>
-                            <p className="dim">Calicut, Kerala, India</p>
+                            <p className="dim">Calicut, Kerala, India · 2 weeks notice</p>
                         </div>
                         <form className="form" onSubmit={submit}>
                             <label>Your name
@@ -38,7 +38,7 @@ export default function Contact() {
                 <div className="wrap footer__inner">
                     <div className="footer__links">
                         <a href="https://www.linkedin.com/in/amal-raj-v-434737267" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                        <a href="https://github.com/amalraj-v" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a href="https://github.com/amalraj2000" target="_blank" rel="noopener noreferrer">GitHub</a>
                         <a href="mailto:amalrajvelliyenchery1@gmail.com">Email</a>
                         <a href="#top">Back to top ↑</a>
                     </div>

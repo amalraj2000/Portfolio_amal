@@ -1,82 +1,108 @@
 export const stats = [
-    { label: 'Experience', value: '2+ Years' },
-    { label: 'Live Projects', value: '10+' },
-    { label: 'Framework', value: 'Laravel' },
+    { label: 'Experience', value: '3 Years' },
+    { label: 'Production apps', value: '20+' },
+    { label: 'Primary stack', value: 'Laravel + Next.js' },
     { label: 'Cloud', value: 'AWS' }
 ];
 
 export const skills = [
-    'PHP / Laravel',
-    'HTML/CSS',
-    'JS',
+    'Laravel',
+    'Next.js',
+    'React',
+    'Node.js',
+    'PHP',
+    'JavaScript',
+    'Tailwind CSS',
     'MySQL',
     'PostgreSQL',
-    'DynamoDB',
-    'MongoDB',
+    'Supabase',
+    'Firebase',
+    'Stripe',
     'Docker',
-    'Git',
-    'S3 BUCKET',
-    'React.js',
-    'Node.js',
-    'AWS',
+    'AWS S3',
 ];
 
 export const experiences = [
     {
         id: 1,
-        company: 'Limenzy Technologies Pvt Ltd',
-        role: 'PHP Laravel Developer',
-        period: 'Present',
+        company: 'Limenzy Technologies Pvt. Ltd.',
+        role: 'Software Developer',
+        period: 'Jan 2024 – Present',
+        location: 'Calicut',
         link: 'https://limenzy.com',
-        description: 'Currently working as a core developer, managing enterprise-level applications and delivering robust backend solutions. Specializing in scalable architecture and performance optimization.',
-        skills: ['Laravel 11', 'MySQL', 'APIs']
+        description: 'Engineered, deployed and scaled 20+ live production web applications on tight delivery timelines using PHP, Laravel and Next.js. Migrated legacy enterprise systems to modern Laravel architectures and brought AI-assisted workflows into day-to-day backend engineering.',
+        skills: ['Laravel', 'Next.js', 'Legacy migration']
     },
     {
         id: 2,
-        company: 'Baabtra',
-        role: 'Full Stack Internship',
-        period: '6 Months',
+        company: 'Baabtra Software Technologies Pvt. Ltd.',
+        role: 'Software Developer Intern',
+        period: 'Aug – Dec 2023',
         location: 'Calicut',
         link: 'https://baabtra.com/',
-        description: 'Completed intensive training and internship, gaining hands-on experience in full-stack web development technologies including PHP, Laravel, MySQL, and JavaScript.',
-        skills: ['PHP', 'HTML/CSS', 'JS']
+        description: 'Built and tested dynamic web applications with PHP and Laravel, applying MVC architecture and relational database design, with custom routing, controllers and Eloquent ORM queries.',
+        skills: ['PHP', 'Laravel', 'Eloquent']
     }
 ];
 
 export const educationData = [
     {
         id: 1,
-        degree: 'Bachelor of Engineering (CSE)',
-        institution: 'CMS College of Engineering and Technology',
-        university: 'Anna University',
+        degree: 'B.E. in Computer Science and Engineering',
+        institution: 'Anna University',
         location: 'Coimbatore',
-        period: 'Graduated',
-        desc: 'Specialized in Computer Science and Engineering, building a strong foundation in algorithms, data structures, and software engineering principles.'
-    },
-    {
-        id: 2,
-        degree: 'Plus Two (Higher Secondary)',
-        institution: 'Markaz HSS',
-        board: 'Kerala State Syllabus',
-        location: 'Calicut',
-        period: 'Completed',
-        desc: 'Focused on Computer Science and Mathematics, developing early programming skills and analytical thinking.'
-    },
-    {
-        id: 3,
-        degree: 'Secondary Schooling',
-        institution: 'Sri Sri Ravishankar Vidhya Mandhir (SSRVM)',
-        board: 'CBSE Syllabus',
-        location: 'Kovoor, Calicut',
-        period: 'Completed',
-        desc: 'Completed early education with a focus on holistic development and academic excellence.'
+        period: 'Aug 2019 – Jun 2023',
+        university: 'CGPA 7.5 / 10',
+        desc: 'Computer Science and Engineering, with a foundation in algorithms, data structures and software engineering.'
     }
 ];
 
 export const projects = [
     {
         id: 1,
-        title: 'UK Contruction Group',
+        title: 'PCH',
+        category: 'Sports club & tournament platform',
+        region: 'USA',
+        description: 'A multi-role American sports tournament management platform.',
+        points: [
+            'Event creation, bracket generation, team rosters and game scheduling modules.',
+            'Real-time messaging and push notifications with Firebase.',
+            'Secure REST APIs with Laravel Passport / Sanctum, covered by PHPUnit test suites.'
+        ],
+        tech: ['Laravel 10', 'MySQL', 'Firebase', 'Passport', 'PHPUnit']
+    },
+    {
+        id: 2,
+        title: 'Parkteufel.de',
+        category: 'Airport parking booking platform',
+        region: 'Germany',
+        description: 'A multi-portal German airport parking slot booking platform.',
+        points: [
+            'Dynamic pricing models and promotional discount codes.',
+            'Stripe payments, Google Places verified reviews and Awin affiliate tracking.',
+            'Automated emails, PDF invoices and Excel reporting exports.'
+        ],
+        tech: ['Laravel', 'MySQL', 'Stripe', 'Google Places', 'Awin']
+    },
+    {
+        id: 3,
+        title: 'ACE Mentor',
+        category: 'Program management platform',
+        region: 'USA',
+        description: 'A student affiliate and program management portal for students, mentors, alumni and admins.',
+        points: [
+            'Registration, scholarships, consent forms and email campaigns.',
+            'Legacy Laravel scholarship workflows ported to a modular Next.js app on live PostgreSQL.',
+            'Alumni search, publish-date enforcement and dynamic validation under RBAC.'
+        ],
+        tech: ['Next.js 16', 'React 19', 'Supabase', 'Drizzle', 'Zod', 'TanStack Query']
+    }
+];
+
+export const otherProjects = [
+    {
+        id: 1,
+        title: 'UK Construction Group',
         category: 'Enterprise / Laravel',
         description: 'Managed 5+ projects for this major UK business in mechanical & construction fields. Successfully migrated 4 legacy projects to the latest Laravel 12 version.',
         tech: ['Laravel', 'MySQL']
@@ -94,13 +120,6 @@ export const projects = [
         category: 'Healthcare / Mental Health',
         description: 'A mental health web application focused on Cognitive Behavioral Therapy resources and tracking.',
         tech: ['Laravel', 'MySQL']
-    },
-    {
-        id: 4,
-        title: 'Parkteufel',
-        category: 'Booking System',
-        description: 'German parking space booking platform allowing users to reserve and manage parking spots efficiently.',
-        tech: ['Laravel', 'Stripe', 'Google Maps API', 'MySQL']
     },
     {
         id: 5,
@@ -147,15 +166,16 @@ export const projects = [
     {
         id: 11,
         title: 'Perfmech',
-        category: 'Company registeration portal',
-        description: 'Company registeration portal.',
+        category: 'Company registration portal',
+        description: 'Company registration portal.',
         tech: ['Laravel', 'MySQL']
     },
     {
         id: 12,
-        title: 'Mentoring web appin',
+        title: 'Mentoring Web App',
         category: 'Student mentorship platform',
         description: 'Student mentorship platform.',
         tech: ['Laravel', 'MySQL']
     }
 ];
+
